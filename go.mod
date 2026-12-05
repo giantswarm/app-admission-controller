@@ -103,7 +103,7 @@ replace golang.org/x/sys v0.43.0 => golang.org/x/sys v0.47.0
 
 replace google.golang.org/grpc v1.79.3 => google.golang.org/grpc v1.83.2
 
-replace go.opentelemetry.io/otel => go.opentelemetry.io/otel v1.47.0
+replace go.opentelemetry.io/otel => go.opentelemetry.io/otel v1.48.0
 
 replace github.com/grpc-ecosystem/grpc-gateway/v2 v2.27.7 => github.com/grpc-ecosystem/grpc-gateway/v2 v2.33.0
 

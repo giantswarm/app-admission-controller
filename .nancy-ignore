@@ -1,0 +1,2 @@
+CVE-2026-97044 until=2027-01-15 # golang.org/x/net@v0.63.0 since=2026-12-16
+CVE-2026-97047 until=2027-01-15 # golang.org/x/net@v0.63.0 since=2026-12-16

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update go.opentelemetry.io/otel to v1.48.0 (giantswarm/app-admission-controller#877)
+
 ## [2.2.1] - 2026-11-26
 
 ### Changed

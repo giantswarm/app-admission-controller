@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Update github.com/masterminds/semver/v3 to v3.5.0 (giantswarm/app-admission-controller#817)
+- Update architect to v10.20.0 (giantswarm/app-admission-controller#874)
 
 ## [2.2.1] - 2026-11-26
 
